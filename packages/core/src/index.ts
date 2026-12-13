@@ -22,3 +22,4 @@ export * from './dictionary';
 export * from './quiz';
 export * from './backup';
 export * from './storage/store';
+export * from './dictionaryBuild';
